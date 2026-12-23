@@ -1,16 +1,17 @@
 # Hi, I'm Muhammad Musab 👋
 
-**BS Computer Science student | MERN Stack trainee | Lahore, Pakistan**
+**BS Computer Science student | MERN Stack Intern | Lahore, Pakistan**
 
 I'm an aspiring AI and software developer, documenting my learning journey in public.
 
 ## 🔭 What I'm doing
-- Learning the MERN Stack at Qalam.IT
+- Doing a MERN Stack internship at Qalam.IT
 - Building **AERVIS**, a personal AI assistant
 - Studying BSCS at Virtual University of Pakistan
 
 ## 💼 Experience
 - **Frappe/ERPNext Developer** at LucrumX, Lahore (previous role)
+- **MERN Stack Intern** at Qalam.IT (current)
 
 ## 🛠️ Skills
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
