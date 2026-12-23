@@ -9,6 +9,9 @@ I'm an aspiring AI and software developer, documenting my learning journey in pu
 - Building **AERVIS**, a personal AI assistant
 - Studying BSCS at Virtual University of Pakistan
 
+## 💼 Experience
+- **Frappe/ERPNext Developer** at LucrumX, Lahore (previous role)
+
 ## 🛠️ Skills
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -19,6 +22,8 @@ I'm an aspiring AI and software developer, documenting my learning journey in pu
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Frappe](https://img.shields.io/badge/Frappe-0089FF?style=for-the-badge)
+![ERPNext](https://img.shields.io/badge/ERPNext-5E64FF?style=for-the-badge)
 
 ## 📫 Connect
 [LinkedIn](https://www.linkedin.com/in/muhammad-musab-5a463b380/)
