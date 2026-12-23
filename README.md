@@ -6,26 +6,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00C2FF&center=true&vCenter=true&width=600&lines=MERN+Stack+Intern+%40+Qalam.IT;BSCS+Student+from+Lahore;Building+AERVIS%2C+my+AI+assistant;Aspiring+AI+%2F+Software+Developer" alt="Typing intro" />
 </p>
 
-## 🧠 whoami
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?..." alt="Typing intro" />
+</p>
 
-```js
-const musab = {
-  location: "Lahore, Pakistan",
-  education: "BS Computer Science, Virtual University of Pakistan",
-  currentRole: "MERN Stack Intern @ Qalam.IT",
-  previousRole: "Frappe/ERPNext Developer @ LucrumX",
-  building: "AERVIS (personal AI assistant)",
-  interests: ["AI", "Python", "Web Development"],
-  goal: "Build software that solves real-world problems"
-};
-```
-
-## 💼 Journey
-
-| Status | Role | Company |
-|:---:|---|---|
-| 🟢 Current | MERN Stack Intern | Qalam.IT |
-| ✅ Previous | Frappe/ERPNext Developer | LucrumX, Lahore |
+<p align="center">
+  <img src="./about.svg" width="100%" alt="MERN Stack Intern at Qalam.IT. Previously Frappe/ERPNext Developer at LucrumX. Building AERVIS. BS Computer Science at Virtual University of Pakistan." />
+</p>
 
 ## 🛠️ Tech Arsenal
 
