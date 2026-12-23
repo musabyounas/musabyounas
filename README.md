@@ -7,10 +7,6 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?..." alt="Typing intro" />
-</p>
-
-<p align="center">
   <img src="./about.svg" width="100%" alt="MERN Stack Intern at Qalam.IT. Previously Frappe/ERPNext Developer at LucrumX. Building AERVIS. BS Computer Science at Virtual University of Pakistan." />
 </p>
 
